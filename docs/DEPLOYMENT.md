@@ -99,7 +99,7 @@ necesita una URL o una cadena de conexión del anterior.
    | Build output directory | `dist` |
 
 3. Variables de entorno: `PUBLIC_API_URL = https://<servicio>.onrender.com` y
-   `NODE_VERSION = 20`.
+   `NODE_VERSION = 22`.
 4. Al terminar, copiar el dominio (`https://<proyecto>.pages.dev`), ponerlo en
    `BACKEND_CORS_ORIGINS` de Render y guardar (Render se redespliega solo).
 5. **Verificación:** abrir la web, hacer una pregunta y comprobar en la pestaña
