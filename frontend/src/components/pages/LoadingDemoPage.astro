@@ -1,0 +1,35 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import HeroIntro from "@/components/sections/HeroIntro.astro";
+import SubmittedPrompt from "@/components/sections/SubmittedPrompt.astro";
+import LoadingPanel from "@/components/sections/LoadingPanel.astro";
+import SiteFooter from "@/components/layout/SiteFooter.astro";
+import { getTranslations, type Locale } from "@/i18n";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getTranslations(locale);
+---
+
+<Layout title={t.meta.title} locale={locale}>
+
+  <main class="relative z-20 flex min-h-screen flex-grow items-center justify-center px-margin-edge pb-24 pt-32">
+    <div id="parallax-container" class="flex w-full max-w-container-max flex-col items-center text-center">
+      <HeroIntro locale={locale} receded />
+      <SubmittedPrompt locale={locale} question="" />
+      <LoadingPanel loading={t.loading} demo />
+    </div>
+  </main>
+
+  <SiteFooter locale={locale} class="z-20" />
+
+</Layout>
+
+<script>
+  import { initCursorParallax } from "@/lib/cursor-parallax";
+
+  initCursorParallax(15);
+</script>

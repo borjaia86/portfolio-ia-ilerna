@@ -1,0 +1,7 @@
+,pred_experiencia,pred_formacion,pred_proyectos,pred_habilidades,pred_contacto,pred_fuera_de_ambito
+real_experiencia,12,0,0,0,0,0
+real_formacion,0,12,0,0,0,0
+real_proyectos,0,0,12,0,0,0
+real_habilidades,0,0,0,12,0,0
+real_contacto,0,0,1,0,11,0
+real_fuera_de_ambito,0,0,0,0,0,12

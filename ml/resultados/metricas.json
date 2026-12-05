@@ -1,0 +1,75 @@
+{
+  "fecha": "2026-12-05T10:16:00+00:00",
+  "dataset": {
+    "preguntas": 360,
+    "train": 288,
+    "test": 72
+  },
+  "validacion_cruzada": {
+    "tfidf": {
+      "f1_macro_media": 0.6674,
+      "f1_macro_std": 0.0409
+    },
+    "embeddings": {
+      "f1_macro_media": 0.9757,
+      "f1_macro_std": 0.0082
+    }
+  },
+  "modelo_elegido": "embeddings",
+  "test": {
+    "f1_macro": 0.9861,
+    "objetivo_f1_macro": 0.8,
+    "cumple_objetivo": true,
+    "por_clase": {
+      "experiencia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "formacion": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "proyectos": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1-score": 0.96,
+        "support": 12.0
+      },
+      "habilidades": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "contacto": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9565217391304348,
+        "support": 12.0
+      },
+      "fuera_de_ambito": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "accuracy": 0.9861111111111112,
+      "macro avg": {
+        "precision": 0.9871794871794872,
+        "recall": 0.9861111111111112,
+        "f1-score": 0.986086956521739,
+        "support": 72.0
+      },
+      "weighted avg": {
+        "precision": 0.9871794871794872,
+        "recall": 0.9861111111111112,
+        "f1-score": 0.986086956521739,
+        "support": 72.0
+      }
+    }
+  }
+}

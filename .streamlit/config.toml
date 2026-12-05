@@ -1,0 +1,11 @@
+[browser]
+gatherUsageStats = false
+
+# Tema claro, con los mismos colores que la web (inspirados en ilerna.es).
+[theme]
+base = "light"
+primaryColor = "#00a3b8"
+backgroundColor = "#f0efec"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#202020"
+font = "sans serif"

@@ -1,0 +1,94 @@
+{
+  "k": 7,
+  "silueta_por_k": {
+    "2": 0.0635,
+    "3": 0.0684,
+    "4": 0.0773,
+    "5": 0.0862,
+    "6": 0.0913,
+    "7": 0.0937,
+    "8": 0.0912,
+    "9": 0.0858,
+    "10": 0.0903
+  },
+  "ari": 0.8398,
+  "grupos": [
+    {
+      "grupo": 0,
+      "preguntas": 60,
+      "intencion_dominante": "proyectos",
+      "pureza": 0.967,
+      "ejemplos": [
+        "¿Ha hecho proyectos personales?",
+        "¿Tiene algún proyecto publicado?",
+        "Show me his projects"
+      ]
+    },
+    {
+      "grupo": 1,
+      "preguntas": 54,
+      "intencion_dominante": "experiencia",
+      "pureza": 1.0,
+      "ejemplos": [
+        "¿Qué ha hecho antes de su empleo actual?",
+        "donde a trabajado",
+        "Dime los trabajos que ha tenido"
+      ]
+    },
+    {
+      "grupo": 2,
+      "preguntas": 30,
+      "intencion_dominante": "contacto",
+      "pureza": 0.9,
+      "ejemplos": [
+        "¿Puedo enviarle una oferta de trabajo?",
+        "Is he open to remote work?",
+        "Quiero ofrecerle un puesto"
+      ]
+    },
+    {
+      "grupo": 3,
+      "preguntas": 59,
+      "intencion_dominante": "habilidades",
+      "pureza": 0.966,
+      "ejemplos": [
+        "¿Tiene buen nivel con herramientas de productividad?",
+        "¿Maneja herramientas de diseño?",
+        "Does he know how to use ElevenLabs?"
+      ]
+    },
+    {
+      "grupo": 4,
+      "preguntas": 31,
+      "intencion_dominante": "contacto",
+      "pureza": 1.0,
+      "ejemplos": [
+        "¿Tiene teléfono de contacto?",
+        "¿Cómo puedo contactar con Borja?",
+        "How do I reach him?"
+      ]
+    },
+    {
+      "grupo": 5,
+      "preguntas": 57,
+      "intencion_dominante": "formacion",
+      "pureza": 1.0,
+      "ejemplos": [
+        "¿Cuál es su formación académica?",
+        "¿Tiene algún título universitario?",
+        "¿Tiene estudios superiores?"
+      ]
+    },
+    {
+      "grupo": 6,
+      "preguntas": 69,
+      "intencion_dominante": "fuera_de_ambito",
+      "pureza": 0.855,
+      "ejemplos": [
+        "Write me a poem about the sea",
+        "Tell me a joke",
+        "Give me a lasagna recipe"
+      ]
+    }
+  ]
+}

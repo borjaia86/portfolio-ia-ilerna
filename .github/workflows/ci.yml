@@ -1,0 +1,48 @@
+# Integración continua de IALerna (OE6).
+# En cada push y pull request comprueba las tres partes del proyecto. Render y
+# Cloudflare Pages despliegan por su cuenta desde la rama principal; si este
+# flujo falla, el error se ve en GitHub antes de que llegue a producción.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    name: Backend y panel (pytest)
+    runs-on: ubuntu-latest
+    env:
+      # Las pruebas no llaman a Gemini (la evaluación real va aparte, con
+      # RUN_EVAL=1); el cliente del SDK solo exige que exista una clave.
+      GEMINI_API_KEY: clave-falsa-para-tests
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: |
+          pip install -r backend/requirements.txt
+          pip install -r dashboard/requirements.txt
+      - name: Pruebas del backend
+        working-directory: backend
+        run: pytest -q
+      - name: Pruebas del ETL del panel
+        run: pytest dashboard -q
+
+  frontend:
+    name: Frontend (astro check y build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run build
