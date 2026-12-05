@@ -78,7 +78,7 @@ portfolio-ia-ilerna/
 
 ## Puesta en marcha en local (Windows)
 
-Requisitos: Python 3.12, Node.js 20 y una clave gratuita de
+Requisitos: Python 3.12, Node.js 22 y una clave gratuita de
 [Google AI Studio](https://aistudio.google.com/apikey).
 
 ### 1. Backend
